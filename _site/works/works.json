@@ -1,5 +1,43 @@
 [
   {
+    "path": "works/2025-11-08-elecciones-2024/",
+    "title": "Uruguay: de la sociedad amortiguadora a la polarización afectiva",
+    "description": "Book chapter in *Elecciones y comportamiento electoral en una democracia de partidos: ciclo electoral 2024 en Uruguay* (2025).",
+    "author": [
+      {
+        "name": "Federico Acosta y Lara",
+        "url": {}
+      },
+      {
+        "name": "Juan Andrés Moraes",
+        "url": {}
+      }
+    ],
+    "date": "2025-11-08",
+    "categories": [],
+    "contents": "\nAbstract\nThis chapter examines the rise of affective polarization in Uruguay, a country traditionally regarded as one of the most moderate and consensual democracies in Latin America. Drawing on comparative and national survey data, it shows that Uruguay exhibits consistently high levels of affective polarization since 2009, driven mainly by ideology and partisan attachment. The analysis challenges the idea of Uruguayan exceptionalism and highlights how emotions, identities, and negative campaigning have reshaped the country’s political landscape.\nAccess and citation\nResource\nLink\nISBN record\nView entry →\nReplication materials\nReplication data and code are available upon request.\n\n\n\n",
+    "preview": {},
+    "last_modified": "2026-03-23T15:11:12-05:00",
+    "input_file": "index.knit.md"
+  },
+  {
+    "path": "works/2025-11-04-masterthesis/",
+    "title": "Los perdedores importan: la derecha latinoamericana durante el giro a la izquierda",
+    "description": "Tesis de Maestría",
+    "author": [
+      {
+        "name": "Federico Acosta y Lara",
+        "url": {}
+      }
+    ],
+    "date": "2024-05-25",
+    "categories": [],
+    "contents": "\nAbstract\nHow did Latin American right-wing parties adapt programmatically to remain competitive during the left turn? To address this question, this study seeks to contribute to the literature on Latin America’s left turn by analyzing the political strategies of right-wing parties—the main losers of that shift. Using a two-dimensional spatial approach and quantitative analysis, it argues that right-wing parties adopted a set of programmatic positioning strategies to stay competitive. First, they de-emphasized economic issues while emphasizing value-based ones. Second, they centered their positions on the economic axis while moving toward the extreme on the values axis. Third, they blurred—or made less clear—their stances on economic issues while clarifying their positions on value issues.\nThese propositions are empirically tested using expert survey data from V-Party, legislative elite surveys from PELA-USAL, and programmatic positioning measures based on data from the Manifesto Project. The study concludes that, on average, Latin American right-wing parties did indeed implement these strategies.\nAccess and citation\nResource\nLink\nThesis repository (Universidad de la República)\nView thesis →\nFull text (PDF)\nDownload here →\nGoogle Scholar\nView entry →\nReplication materials\nReplication data upon request\n\n\n\n",
+    "preview": {},
+    "last_modified": "2026-03-23T15:08:51-05:00",
+    "input_file": "index.knit.md"
+  },
+  {
     "path": "works/2022-12-04-elecciones-2019/",
     "title": "We are fantastic, are we?",
     "description": "Book chapter in *De la estabilidad al equilibrio inestable*, published by the Department of Political Science, Universidad de la República (2022).",
