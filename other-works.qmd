@@ -1,0 +1,19 @@
+---
+title: "Other works"
+description: "Book chapters, theses, and other research by Federico Acosta y Lara."
+aliases:
+  - works.html
+page-layout: article
+listing:
+  contents: "works/*/index.qmd"
+  sort: "date desc"
+  type: default
+  fields: [title, description, author, date]
+  date-format: "YYYY"
+  page-size: 20
+  sort-ui: false
+  filter-ui: false
+---
+
+Book chapters, theses, and other research pieces.
+

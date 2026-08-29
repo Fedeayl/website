@@ -1,0 +1,29 @@
+---
+title: "Curriculum vitae"
+description: "Curriculum vitae of Federico Acosta y Lara."
+page-layout: article
+---
+
+::: {.cv-panel}
+::: {}
+## Academic CV
+
+Education, research experience, publications, and professional activities.
+:::
+
+[Download PDF](assets/files/cv/federico-acosta-y-lara-cv.pdf){.site-button .primary download=""}
+:::
+
+## Current position
+
+Ph.D. student in Political Science at Washington University in St. Louis.
+
+## Education
+
+- Master's degree in Political Science, Universidad de la República, 2024.
+- Diploma in Economics, Universidad de la República, 2021.
+- B.A. in Political Science, Universidad de la República, 2020.
+
+## Research interests
+
+Political economy; distributive politics; political representation; elections and party competition; affective polarization; Latin American politics.

@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://fedeacostaylara.com/sitemap.xml
+

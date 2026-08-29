@@ -1,0 +1,34 @@
+---
+title: "We are fantastic, are we?"
+description: "Book chapter in De la estabilidad al equilibrio inestable (2022)."
+author:
+  - name: "Federico Acosta y Lara"
+    orcid: "0000-0001-9238-2162"
+  - name: "Guillermo Martínez"
+  - name: "Juan Andrés Moraes"
+    orcid: "0000-0002-7406-3691"
+  - name: "Marcelo Wilchinski"
+    orcid: "0000-0002-3314-0910"
+date: 2022-12-04
+date-format: "YYYY"
+aliases:
+  - elecciones-2019.html
+body-classes: work-page
+page-layout: article
+---
+
+## Abstract
+
+In this chapter we analyze the Uruguayan political system from a comparative perspective. We show that the system is less volatile and less fragmented than almost any other in the region. Conversely, it is the most ideologically polarized. Looking at temporal trends, we find a growing pattern across all these dimensions.
+
+## Access and citation
+
+| Resource | Link |
+|---|---|
+| Book chapter | [Download PDF](https://github.com/Fedeayl/Libro-Elecciones/blob/main/De%20la%20estabilidad%20al%20equilibrio%20inestable_2021.pdf) |
+| ISBN record | [View entry](http://isbn.bibna.gub.uy/catalogo.php?mode=detalle&nt=42860) |
+
+## Replication materials
+
+Data and code are available in the [project repository](https://github.com/Fedeayl/Libro-Elecciones).
+

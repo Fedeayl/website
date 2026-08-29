@@ -1,0 +1,33 @@
+---
+title: "COVID-19 y elecciones subnacionales en Uruguay"
+description: "Book chapter in La democracia a prueba (2022)."
+author:
+  - name: "Federico Acosta y Lara"
+    orcid: "0000-0001-9238-2162"
+  - name: "Diego Luján"
+    orcid: "0000-0002-2045-7652"
+date: 2022-12-04
+date-format: "YYYY"
+aliases:
+  - covidydep2020.html
+body-classes: work-page
+page-layout: article
+---
+
+## Abstract
+
+In this chapter we use a rational choice approach to analyze the effects of the COVID-19 pandemic on turnout in the 2020 Uruguayan subnational elections. We discuss how public health restrictions, risk perceptions, and local electoral dynamics shaped participation in a context of uncertainty and reduced mobilization.
+
+## Access and citation
+
+| Resource | Link |
+|---|---|
+| Book chapter | [Download PDF](https://github.com/Fedeayl/Departamentales-vs-COVID/blob/master/depcovidCHP.pdf) |
+| Full book | [View publication](http://rephip.unr.edu.ar/xmlui/bitstream/handle/2133/23410/La-democracia-a-prueba.pdf?sequence=3) |
+| ISBN record | [View entry](http://isbn.bibna.gub.uy/catalogo.php?mode=detalle&nt=42860) |
+| Google Scholar | [View results](https://scholar.google.com/scholar?hl=en&q=COVID-19+y+elecciones+subnacionales+en+Uruguay+Acosta+y+Lara+Luján+2022) |
+
+## Replication materials
+
+Data and code are available in the [project repository](https://github.com/Fedeayl/Departamentales-vs-COVID).
+

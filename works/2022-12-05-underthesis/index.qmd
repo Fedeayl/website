@@ -1,0 +1,30 @@
+---
+title: "Coordinación Electoral y Doble Voto Simultáneo (Undergraduate Thesis)"
+description: "Undergraduate thesis on electoral coordination at the subnational level in Uruguay."
+author:
+  - name: "Federico Acosta y Lara"
+    orcid: "0000-0001-9238-2162"
+date: 2022-12-04
+date-format: "YYYY"
+aliases:
+  - underthesis.html
+body-classes: work-page
+page-layout: article
+---
+
+## Abstract
+
+In my undergraduate thesis I studied electoral coordination at the subnational level in Uruguay. The work explores how the *Double Simultaneous Vote* mechanism affects the coordination of candidates in departmental elections and the implications for local party competition and representation.
+
+## Access and citation
+
+| Resource | Link |
+|---|---|
+| Thesis repository | [Universidad de la República](https://hdl.handle.net/20.500.12008/26081) |
+| Full text | [Download PDF](https://www.colibri.udelar.edu.uy/jspui/bitstream/20.500.12008/26081/1/TCP_AcostayLaraFederico.pdf) |
+| Google Scholar | [View entry](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=OwmUSLgAAAAJ&citation_for_view=OwmUSLgAAAAJ:d1gkVwhDpl0C) |
+
+## Replication materials
+
+Data and code are available in the [project repository](https://github.com/Fedeayl/Dep_ElectoralCoordinationUY).
+

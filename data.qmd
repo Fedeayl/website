@@ -1,0 +1,16 @@
+---
+title: "Data & code"
+description: "Replication materials, data, and code for research by Federico Acosta y Lara."
+page-layout: article
+listing:
+  contents: "data/*/index.qmd"
+  sort: "date desc"
+  type: default
+  fields: [title, description, date]
+  date-format: "YYYY"
+  page-size: 20
+  sort-ui: false
+  filter-ui: false
+---
+
+Replication materials and reusable research resources. Additional repositories are linked from each publication when available.

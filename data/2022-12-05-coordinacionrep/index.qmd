@@ -1,0 +1,27 @@
+---
+title: "Replication: Coordinación Electoral y Doble Voto Simultáneo"
+description: "Data and code to replicate the results of the article."
+author:
+  - name: "Federico Acosta y Lara"
+    orcid: "0000-0001-9238-2162"
+date: 2022-12-04
+date-format: "YYYY"
+aliases:
+  - coordinacionrep.html
+image: ../../assets/images/electoral-coordination.png
+body-classes: data-page
+page-layout: article
+---
+
+![Effective number of candidates in Uruguayan departmental elections](../../assets/images/electoral-coordination.png){fig-alt="Chart showing the effective number of candidates in Uruguayan departmental elections" width="72%"}
+
+## Materials
+
+| Resource | Link |
+|---|---|
+| Data and code | [GitHub repository](https://github.com/Fedeayl/Dep_ElectoralCoordinationUY) |
+| Published article | [Revista Uruguaya de Ciencia Política](https://doi.org/10.26851/RUCP.31.2.2) |
+| English version | [View PDF](https://github.com/Fedeayl/Dep_ElectoralCoordinationUY/blob/main/ElectoralCoord_UY.pdf) |
+| APA citation | [Download text file](../../assets/files/data/electoral-coordination/citation-apa.txt) |
+| BibTeX citation | [Download BibTeX](../../assets/files/data/electoral-coordination/citation.bib) |
+

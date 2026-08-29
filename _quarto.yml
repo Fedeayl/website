@@ -1,0 +1,70 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - "*.qmd"
+    - "articles/**/*.qmd"
+    - "works/**/*.qmd"
+    - "data/**/*.qmd"
+
+website:
+  title: "Federico Acosta y Lara"
+  description: "Political scientist studying political economy, representation, and affective polarization in Latin America."
+  site-url: "https://fedeacostaylara.com"
+  repo-url: "https://github.com/Fedeayl/website"
+  favicon: assets/images/favicon.png
+  image: assets/images/social-card.png
+  open-graph: true
+  twitter-card: true
+  search:
+    location: navbar
+    type: overlay
+  navbar:
+    title: "Federico Acosta y Lara"
+    background: dark
+    foreground: light
+    pinned: true
+    collapse-below: lg
+    right:
+      - text: "Research"
+        href: research.qmd
+        menu:
+          - text: "Published papers"
+            href: publications.qmd
+          - text: "Working papers"
+            href: working-papers.qmd
+          - text: "Other works"
+            href: other-works.qmd
+      - text: "Data & code"
+        href: data.qmd
+      - text: "CV"
+        href: cv.qmd
+    tools:
+      - icon: github
+        href: "https://github.com/Fedeayl"
+        aria-label: "GitHub profile"
+      - icon: mortarboard
+        href: "https://scholar.google.com/citations?user=OwmUSLgAAAAJ&hl=en"
+        aria-label: "Google Scholar profile"
+      - icon: envelope
+        href: "mailto:acostaylara@wustl.edu"
+        aria-label: "Email Federico Acosta y Lara"
+  page-footer:
+    left: "© Federico Acosta y Lara"
+    right: "Built with [Quarto](https://quarto.org/)"
+    background: dark
+    foreground: light
+    border: false
+
+format:
+  html:
+    lang: en
+    theme: [cosmo, styles.scss]
+    toc: false
+    anchor-sections: true
+    smooth-scroll: true
+    link-external-newwindow: true
+    code-copy: true
+
+execute:
+  freeze: auto

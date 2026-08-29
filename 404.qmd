@@ -1,0 +1,10 @@
+---
+title: "Page not found"
+page-layout: article
+search: false
+---
+
+The page you requested may have moved during the site's reorganization.
+
+[Return to the homepage](index.qmd){.site-button .primary}
+

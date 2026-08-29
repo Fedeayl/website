@@ -1,0 +1,12 @@
+---
+title: "Working papers"
+description: "Current research projects and working papers."
+aliases:
+  - workingpapers.html
+page-layout: article
+---
+
+Current working papers and new research projects will be posted here as they become ready to circulate.
+
+For questions about ongoing work or potential collaboration, please [contact me](mailto:acostaylara@wustl.edu).
+

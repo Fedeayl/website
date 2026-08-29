@@ -1,0 +1,19 @@
+---
+title: "Published papers"
+description: "Peer-reviewed publications by Federico Acosta y Lara."
+aliases:
+  - articles.html
+page-layout: article
+listing:
+  contents: "articles/*/index.qmd"
+  sort: "date desc"
+  type: default
+  fields: [title, description, author, date]
+  date-format: "YYYY"
+  page-size: 20
+  sort-ui: false
+  filter-ui: false
+---
+
+Peer-reviewed research on elections, political parties, representation, and political behavior in Latin America.
+

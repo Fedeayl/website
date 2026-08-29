@@ -1,0 +1,41 @@
+---
+title: "Federico Acosta y Lara"
+description: "Political scientist studying political economy, representation, and affective polarization in Latin America."
+pagetitle: "Federico Acosta y Lara — Political Science"
+body-classes: home-page
+page-layout: full
+title-block-style: none
+image: assets/images/social-card.png
+image-alt: "Federico Acosta y Lara — Political economy, representation, and affective polarization"
+---
+
+::: {.home-hero}
+::: {.hero-identity}
+![](assets/images/profile.png){.profile-photo fig-alt="Federico Acosta y Lara"}
+
+<div class="hero-name">Federico<br>Acosta y Lara</div>
+
+<div class="hero-role">Ph.D. student in Political Science<br>Washington University in St. Louis</div>
+
+::: {.social-links}
+[GitHub](https://github.com/Fedeayl){.social-link aria-label="GitHub profile"}
+[Google Scholar](https://scholar.google.com/citations?user=OwmUSLgAAAAJ&hl=en){.social-link aria-label="Google Scholar profile"}
+[Email](mailto:acostaylara@wustl.edu){.social-link aria-label="Email Federico Acosta y Lara"}
+:::
+:::
+
+::: {.hero-intro}
+<div class="eyebrow">Political economy · Representation · Affective polarization</div>
+
+# Politics, representation, and partisan divisions in Latin America
+
+<p class="hero-lead">I study distributive politics and political representation, as well as the forces that shape affective polarization and partisan divisions. My work focuses primarily on Latin America.</p>
+
+<p class="hero-lead">Before joining WashU, I earned a Master's degree and a B.A. in Political Science from the Universidad de la República, where I also completed a Diploma in Economics.</p>
+
+::: {.hero-actions}
+[View research](research.qmd){.site-button .primary}
+[Download CV](assets/files/cv/federico-acosta-y-lara-cv.pdf){.site-button download=""}
+:::
+:::
+:::

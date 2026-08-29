@@ -1,0 +1,8 @@
+{
+  "private": true,
+  "description": "Netlify build dependency for Federico Acosta y Lara's Quarto website",
+  "dependencies": {
+    "@quarto/netlify-plugin-quarto": "^0.0.5"
+  }
+}
+
