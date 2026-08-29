@@ -27,5 +27,4 @@ The 1996 electoral reform made departmental elections independent from national 
 
 ## Replication materials
 
-Data and code are available in the [replication repository](https://github.com/Fedeayl/Dep_ElectoralCoordinationUY) and on the site's [data page](../../data/2022-12-05-coordinacionrep/).
-
+Data and code are available in the [replication repository](https://github.com/Fedeayl/Dep_ElectoralCoordinationUY).

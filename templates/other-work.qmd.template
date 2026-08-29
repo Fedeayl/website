@@ -1,0 +1,21 @@
+---
+title: "WORK TITLE"
+description: "TYPE OF WORK, INSTITUTION OR PUBLISHER (YEAR)."
+author:
+  - name: "Federico Acosta y Lara"
+    orcid: "0000-0001-9238-2162"
+date: YYYY-MM-DD
+date-format: "YYYY"
+body-classes: work-page
+page-layout: article
+---
+
+## Abstract
+
+ABSTRACT OR DESCRIPTION.
+
+## Access and citation
+
+| Resource | Link |
+|---|---|
+| Full text | [Open or download](URL_OR_FILE.pdf) |

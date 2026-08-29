@@ -1,0 +1,15 @@
+---
+title: "SIDE NOTE TITLE"
+description: "ONE-SENTENCE SUMMARY."
+date: YYYY-MM-DD
+date-format: "MMMM D, YYYY"
+body-classes: article-page
+page-layout: article
+draft: true
+---
+
+INTRODUCTORY PARAGRAPH.
+
+## SECTION TITLE
+
+NOTE TEXT.

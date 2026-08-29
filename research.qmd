@@ -1,39 +1,22 @@
 ---
 title: "Research"
-description: "Research on political economy, representation, elections, and affective polarization in Latin America."
 page-layout: full
 ---
 
 ::: {.content-shell}
-My research connects political economy and political behavior to understand how parties, institutions, and identities shape representation in Latin America.
+My research examines how political institutions and organizations shape the ways citizens are represented, mobilized, and connected to politics.
 
-::: {.research-grid}
-::: {.research-card}
-### Political economy and representation
-
-I study distributive politics, electoral coordination, party competition, and the ways political institutions structure representation.
+::: {.research-nav-grid}
+::: {.research-nav-card}
+### [Peer-Reviewed Articles](publications.qmd)
 :::
 
-::: {.research-card}
-### Affective polarization
-
-I examine the emotional and partisan divisions that structure political competition and how they vary across countries and over time.
-:::
+::: {.research-nav-card}
+### [Working Papers](working-papers.qmd)
 :::
 
-## Featured publication
-
-::: {.featured-work}
-<div class="kicker">Revista Uruguaya de Ciencia Política · 2025</div>
-
-### [Uruguay 2024: el retorno del Frente Amplio y la consolidación de dos bloques electorales](articles/2025-11-03-Uruguayelections2024/)
-
-With Guillermo Martínez. An analysis of Uruguay's 2024 electoral cycle and the consolidation of competition between two stable political blocs.
+::: {.research-nav-card}
+### [Other Work](other-works.qmd)
 :::
-
-::: {.hero-actions}
-[Published papers](publications.qmd){.site-button .primary}
-[Working papers](working-papers.qmd){.site-button}
-[Other works](other-works.qmd){.site-button}
 :::
 :::

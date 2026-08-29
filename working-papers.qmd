@@ -1,12 +1,16 @@
 ---
-title: "Working papers"
-description: "Current research projects and working papers."
+title: "Working Papers"
 aliases:
   - workingpapers.html
-page-layout: article
+page-layout: full
+body-classes: listing-page
+listing:
+  contents: "working-papers/*/index.qmd"
+  sort: "date desc"
+  type: default
+  fields: [title, description, author, date]
+  date-format: "YYYY"
+  page-size: 20
+  sort-ui: false
+  filter-ui: false
 ---
-
-Current working papers and new research projects will be posted here as they become ready to circulate.
-
-For questions about ongoing work or potential collaboration, please [contact me](mailto:acostaylara@wustl.edu).
-

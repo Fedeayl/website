@@ -5,8 +5,6 @@ pagetitle: "Federico Acosta y Lara — Political Science"
 body-classes: home-page
 page-layout: full
 title-block-style: none
-image: assets/images/social-card.png
-image-alt: "Federico Acosta y Lara — Political economy, representation, and affective polarization"
 ---
 
 ::: {.home-hero}
@@ -25,13 +23,9 @@ image-alt: "Federico Acosta y Lara — Political economy, representation, and af
 :::
 
 ::: {.hero-intro}
-<div class="eyebrow">Political economy · Representation · Affective polarization</div>
+<p class="hero-lead">I am a fourth-year Ph.D. student in Political Science at Washington University in St. Louis. My research in comparative politics and political economy examines how political institutions and party organization shape representation, distributive politics, and political polarization. My work focuses primarily on Latin America.</p>
 
-# Politics, representation, and partisan divisions in Latin America
-
-<p class="hero-lead">I study distributive politics and political representation, as well as the forces that shape affective polarization and partisan divisions. My work focuses primarily on Latin America.</p>
-
-<p class="hero-lead">Before joining WashU, I earned a Master's degree and a B.A. in Political Science from the Universidad de la República, where I also completed a Diploma in Economics.</p>
+<p class="hero-lead">Before joining WashU, I earned a Master’s degree and a B.A. in Political Science from the Universidad de la República (Uruguay), where I also completed a Diploma in Economics.</p>
 
 ::: {.hero-actions}
 [View research](research.qmd){.site-button .primary}

@@ -5,7 +5,10 @@ project:
     - "*.qmd"
     - "articles/**/*.qmd"
     - "works/**/*.qmd"
-    - "data/**/*.qmd"
+    - "working-papers/**/*.qmd"
+    - "side-notes/**/*.qmd"
+    - "!data/**"
+    - "!templates/**"
 
 website:
   title: "Federico Acosta y Lara"
@@ -13,7 +16,6 @@ website:
   site-url: "https://fedeacostaylara.com"
   repo-url: "https://github.com/Fedeayl/website"
   favicon: assets/images/favicon.png
-  image: assets/images/social-card.png
   open-graph: true
   twitter-card: true
   search:
@@ -29,14 +31,16 @@ website:
       - text: "Research"
         href: research.qmd
         menu:
-          - text: "Published papers"
+          - text: "Peer-Reviewed Articles"
             href: publications.qmd
           - text: "Working papers"
             href: working-papers.qmd
-          - text: "Other works"
+          - text: "Other Work"
             href: other-works.qmd
-      - text: "Data & code"
-        href: data.qmd
+      - text: "Teaching"
+        href: teaching.qmd
+      - text: "Side Notes"
+        href: side-notes.qmd
       - text: "CV"
         href: cv.qmd
     tools:

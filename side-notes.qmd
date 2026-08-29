@@ -1,0 +1,16 @@
+---
+title: "Side Notes"
+page-layout: full
+body-classes: listing-page
+listing:
+  contents: "side-notes/*/index.qmd"
+  sort: "date desc"
+  type: default
+  fields: [title, description, date]
+  date-format: "MMMM D, YYYY"
+  page-size: 20
+  sort-ui: false
+  filter-ui: false
+---
+
+A collection of advice, observations, and occasional digressions on research, teaching, and academic life.
