@@ -9,13 +9,12 @@ website/
 ├── index.qmd             # Página principal
 ├── research.qmd          # Página Research
 ├── publications.qmd      # Listado de artículos publicados
-├── working-papers.qmd    # Listado de working papers
+├── working-papers.qmd    # Working papers completos en una sola página
 ├── other-works.qmd       # Listado de otros trabajos
 ├── teaching.qmd          # Página Teaching
 ├── side-notes.qmd        # Listado de Side Notes
 ├── cv.qmd                # Página de CV
 ├── articles/             # Una carpeta por artículo publicado
-├── working-papers/       # Una carpeta por working paper
 ├── works/                # Una carpeta por otro trabajo
 ├── side-notes/           # Una carpeta por nota
 ├── assets/images/        # Fotografías e imágenes generales
@@ -40,12 +39,7 @@ Abrir el nuevo `index.qmd`, reemplazar todos los campos escritos en mayúsculas 
 
 ### Working paper
 
-```bash
-mkdir -p working-papers/2026-08-29-titulo-corto
-cp working-papers/_template/index.qmd working-papers/2026-08-29-titulo-corto/index.qmd
-```
-
-En el archivo copiado, cambiar `draft: true` por `draft: false` cuando esté listo para publicarse.
+Los working papers se muestran completos en una sola página. Abrir `templates/working-paper-entry.md.template`, copiar el bloque y pegarlo dentro de `working-papers.qmd`, antes del último cierre `:::`. Reemplazar el título, los coautores y el abstract. Si no hay coautores, eliminar la línea que comienza con `With`.
 
 ### Otro trabajo
 
@@ -61,7 +55,7 @@ mkdir -p side-notes/2026-08-29-titulo-corto
 cp side-notes/_template/index.qmd side-notes/2026-08-29-titulo-corto/index.qmd
 ```
 
-En el archivo copiado, cambiar `draft: true` por `draft: false` cuando esté listo para publicarse. Las plantillas de artículos y otros trabajos terminan en `.qmd.template`; las de Working Papers y Side Notes tienen `draft: true`. Ninguna se publica.
+En el archivo copiado, cambiar `draft: true` por `draft: false` cuando esté listo para publicarse. Las plantillas no aparecen en el sitio hasta que se copian a una sección publicable.
 
 ## Imágenes y documentos
 
