@@ -1,0 +1,30 @@
+---
+title: "Institutions, Candidates, and the Rhetoric of Personalism: Evidence from Latin America"
+description: "Published in Representation (2026)."
+author:
+  - name: "Federico Acosta y Lara"
+    orcid: "0000-0001-9238-2162"
+  - name: "Diego Luján"
+    orcid: "0000-0002-2045-7652"
+date: 2026-11-04
+date-format: "YYYY"
+body-classes: article-page
+page-layout: article
+---
+
+## Abstract
+
+Personalistic leadership has long shaped democratic competition, yet we know little about how institutional contexts condition candidates’ reliance on personal appeals. We argue that institutionalized party competition reduces candidates’ incentives to rely on personalist rhetoric. Where parties provide stronger collective anchors, self-centered appeals become less attractive; where those anchors are weak, candidates can more easily mobilize through personal visibility. To test this argument, we analyze over 40,000 X posts from 131 presidential candidates across 17 Latin American countries from 2010 to 2022, linking text-based measures of personalist rhetoric to V-Dem and V-Party indicators of institutionalization and party organization. Candidates in more institutionalized systems use significantly less personalist rhetoric, while party-level results vary across organizational mechanisms. Such appeals enhance voter attention only where institutional constraints are weak. The study reconceptualizes personalism as an electoral strategy and provides new comparative evidence on how institutions shape leader-centered politics.
+
+## Access and citation
+
+| Resource | Link |
+|---|---|
+| Published version | [Representation](https://doi.org/10.1080/00344893.2026.2753192) |
+| Full text | [Download PDF](the-rhetoric-of-personalism.pdf) |
+| Supplementary material | [Download PDF](the-rhetoric-of-personalism-supplementary-material.pdf) |
+| Google Scholar | [View results](https://scholar.google.com/scholar?hl=en&q=Institutions%2C+Candidates%2C+and+the+Rhetoric+of+Personalism%3A+Evidence+from+Latin+America) |
+
+## Replication materials
+
+Data and code are available in the [Harvard Dataverse replication package](https://doi.org/10.7910/DVN/D3SHOL).
