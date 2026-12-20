@@ -21,7 +21,7 @@ The 2024 Uruguayan elections marked the return of the Broad Front to government 
 | Resource | Link |
 |---|---|
 | Published version | [Revista Uruguaya de Ciencia Política](https://revistasfcs.edu.uy/index.php/rucp/article/view/154) |
-| Full text | [Download PDF](https://revistasfcs.edu.uy/index.php/rucp/article/view/154/309) |
+| Full text | [Download PDF](uruguay-2024.pdf) |
 | Google Scholar | [View entry](https://scholar.google.com/citations?view_op=view_citation&hl=es&user=OwmUSLgAAAAJ&citation_for_view=OwmUSLgAAAAJ:Y0pCki6q_DkC) |
 
 ## Replication materials

@@ -23,7 +23,7 @@ Latin American democracies have been characterised as the product of personalist
 | Resource | Link |
 |---|---|
 | Published version | [Journal of Politics in Latin America](https://journals.sagepub.com/doi/10.1177/1866802X241250034) |
-| Full text | [View article](https://journals.sagepub.com/doi/epub/10.1177/1866802X241250034) |
+| Full text | [Download PDF](assessing-electoral-personalism.pdf) |
 | Google Scholar | [View results](https://scholar.google.com/scholar?hl=en&q=Assessing+Electoral+Personalism+in+Latin+American+Presidential+Elections) |
 
 ## Replication materials
