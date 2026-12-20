@@ -1,0 +1,30 @@
+---
+title: "Going Personal: Personalist Parties and Leader-Centered Affective Polarization"
+description: "Published in Party Politics (2026)."
+author:
+  - name: "Juan A. Moraes"
+    orcid: "0000-0002-7406-3691"
+  - name: "Federico Acosta y Lara"
+    orcid: "0000-0001-9238-2162"
+date: 2026-12-17
+date-format: "YYYY"
+body-classes: article-page
+page-layout: article
+---
+
+## Abstract
+
+Much of the literature on affective polarization examines how strongly citizens favor political in-groups and dislike out-groups, usually with parties as the main reference points. We argue that party personalism changes the relative affective importance of parties and leaders. As authority becomes concentrated in a dominant leader, political affect should become more strongly centered on that leader relative to the party. We combine CSES party and leader like-dislike evaluations with V-Party measures of party personalism across 155 elections in 55 countries. Higher party personalism is associated with a relative shift in affective differentiation toward leaders, a pattern broadly consistent with within-party comparisons over time. This relationship is concentrated primarily in warmer evaluations of favored leaders rather than stronger hostility toward rivals. The findings connect variation in party organization to the political objects around which affective polarization is structured, adding a party-level perspective to existing explanations of leader-centered affective polarization.
+
+## Access and citation
+
+| Resource | Link |
+|---|---|
+| Published version | [Party Politics](https://journals.sagepub.com/doi/abs/10.1177/13540688261517162) |
+| Full text | [Download PDF](going-personal.pdf) |
+| Supplementary material | [Download PDF](going-personal-supplementary-material.pdf) |
+| Google Scholar | [View entry](https://scholar.google.com/citations?view_op=view_citation&hl=es&user=OwmUSLgAAAAJ&sortby=pubdate&citation_for_view=OwmUSLgAAAAJ:UebtZRa9Y70C) |
+
+## Replication materials
+
+Data and code are available in the [Harvard Dataverse replication package](https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/A5IHID).
